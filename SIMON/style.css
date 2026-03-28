@@ -89,3 +89,11 @@ body {
   filter: brightness(1.5);
   box-shadow: 0 0 20px white;
 }
+
+.flash {
+  background-color: rgb(255, 255, 255) !important;
+}
+
+.user-flash {
+  background-color: wheat !important;
+}
